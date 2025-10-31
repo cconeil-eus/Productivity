@@ -1,0 +1,14 @@
+# Environment files with secrets
+.env
+
+# Temporary processing files
+/tmp/slides_processing/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.log
